@@ -1,0 +1,15 @@
+.tools/
+.vs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+*.user
+secrets.json
+bin/
+obj/
+appsettings.Local.json
+*.pubxml
